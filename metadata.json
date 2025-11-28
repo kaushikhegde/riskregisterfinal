@@ -1,0 +1,5 @@
+{
+  "name": "ComplianceHub Risk Analyzer",
+  "description": "AI-powered Risk Register and Analysis Dashboard capable of analyzing meeting transcripts to identify operational risks, generating heatmaps, and detailed risk tables.",
+  "requestFramePermissions": []
+}
